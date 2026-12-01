@@ -1,4 +1,5 @@
 <?php
+// fonctions.php — Module de gestion des données du Blog
 
 /**
  * Renvoie la liste des derniers articles publiés
@@ -37,3 +38,4 @@ function get_categories() {
         ['id' => 2, 'libelle' => 'Design UI/UX']
     ];
 }
+
