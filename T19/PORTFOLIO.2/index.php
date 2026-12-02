@@ -1,7 +1,4 @@
 <?php
 require_once 'fonctions.php';
-
-$articles = get_articles();
-$categories = get_categories();
-
+$projets = get_projets();
 require 'index-template.php';
